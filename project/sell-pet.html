@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Your Pet - PetConnect</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <button class="btn-back" onclick="window.location.href='home.html'">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <span class="header-title" id="pageTitle">List Your Pet</span>
+                <div style="width: 40px;"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top: 80px; margin-bottom: 100px;">
+        <div class="card" style="max-width: 600px; margin: 24px auto;">
+            <div id="alertContainer"></div>
+
+            <form id="sellPetForm">
+                <div class="input-group">
+                    <label for="petName">Pet Name *</label>
+                    <input
+                        type="text"
+                        id="petName"
+                        placeholder="Enter pet name"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="category">Category *</label>
+                    <select id="category" required>
+                        <option value="">Select category</option>
+                        <option value="Birds">Birds</option>
+                        <option value="Animals">Animals</option>
+                        <option value="Fish">Fish</option>
+                        <option value="Reptiles">Reptiles</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="age">Age *</label>
+                    <input
+                        type="text"
+                        id="age"
+                        placeholder="e.g., 6 months, 2 years"
+                        required
+                    >
+                </div>
+
+                <div class="input-group" id="priceGroup">
+                    <label for="price">Price (₹) *</label>
+                    <input
+                        type="number"
+                        id="price"
+                        placeholder="Enter price"
+                        min="0"
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="location">Location *</label>
+                    <input
+                        type="text"
+                        id="location"
+                        placeholder="e.g., Bangalore, Karnataka"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="description">Description</label>
+                    <textarea
+                        id="description"
+                        rows="4"
+                        placeholder="Tell us more about your pet..."
+                    ></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label for="imageUrls">Image URLs (comma separated) *</label>
+                    <textarea
+                        id="imageUrls"
+                        rows="3"
+                        placeholder="Enter image URLs separated by commas"
+                        required
+                    ></textarea>
+                    <small style="color: var(--text-light); margin-top: 4px; display: block;">
+                        Example: https://example.com/image1.jpg, https://example.com/image2.jpg
+                    </small>
+                </div>
+
+                <div class="input-group" style="display: flex; align-items: center; gap: 8px;">
+                    <input type="checkbox" id="isTrending" style="width: auto;">
+                    <label for="isTrending" style="margin: 0;">Mark as Trending</label>
+                </div>
+
+                <div class="input-group" style="display: flex; align-items: center; gap: 8px;">
+                    <input type="checkbox" id="isNewArrival" style="width: auto;">
+                    <label for="isNewArrival" style="margin: 0;">Mark as New Arrival</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary" id="submitBtn" style="width: 100%; margin-top: 24px;">
+                    <span id="submitBtnText">List Pet</span>
+                    <span id="submitBtnLoading" style="display: none;">
+                        <span class="loading"></span>
+                    </span>
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="home.html" class="bottom-nav-item">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="cart.html" class="bottom-nav-item">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </a>
+        <a href="refer-earn.html" class="bottom-nav-item">
+            <i class="fas fa-gift"></i>
+            <span>Refer</span>
+        </a>
+        <a href="account.html" class="bottom-nav-item">
+            <i class="fas fa-user"></i>
+            <span>Account</span>
+        </a>
+    </nav>
+
+    <script type="module" src="js/sell-pet.js"></script>
+</body>
+</html>

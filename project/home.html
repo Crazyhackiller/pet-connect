@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetConnect - Home</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="home.html" class="logo">
+                    <i class="fas fa-paw"></i>
+                    PetConnect
+                </a>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input
+                        type="text"
+                        id="globalSearch"
+                        placeholder="Search pets, shops, doctors, toys..."
+                    >
+                </div>
+                <div style="display: flex; gap: 12px; align-items: center;">
+                    <button class="dark-mode-toggle" id="darkModeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="btn btn-outline" id="locationBtn" style="padding: 10px 16px;">
+                        <i class="fas fa-location-arrow"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top: 24px;">
+        <div class="banner-carousel">
+            <div class="banner-slide active" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="banner-content">
+                    <h2>Flat 50% OFF</h2>
+                    <p>On your first pet adoption!</p>
+                </div>
+            </div>
+            <div class="banner-slide" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="banner-content">
+                    <h2>₹500 OFF</h2>
+                    <p>On orders above ₹2000</p>
+                </div>
+            </div>
+            <div class="banner-slide" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="banner-content">
+                    <h2>Free Vet Consultation</h2>
+                    <p>Book your first appointment today!</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title">Categories</h2>
+        <div class="category-grid">
+            <div class="category-card" data-category="Birds">
+                <div class="icon">🐦</div>
+                <div class="label">Birds</div>
+            </div>
+            <div class="category-card" data-category="Animals">
+                <div class="icon">🐶</div>
+                <div class="label">Animals</div>
+            </div>
+            <div class="category-card" data-category="Veterinary">
+                <div class="icon">🩺</div>
+                <div class="label">Doctors</div>
+            </div>
+            <div class="category-card" data-category="Toys">
+                <div class="icon">🧸</div>
+                <div class="label">Pet Toys</div>
+            </div>
+            <div class="category-card" data-category="Learning">
+                <div class="icon">📚</div>
+                <div class="label">Learning</div>
+            </div>
+        </div>
+
+        <div style="display: flex; gap: 16px; margin: 32px 0;">
+            <button class="btn btn-primary" id="sellPetBtn" style="flex: 1;">
+                <i class="fas fa-dollar-sign"></i> SELL YOUR PET
+            </button>
+            <button class="btn btn-secondary" id="donatePetBtn" style="flex: 1;">
+                <i class="fas fa-heart"></i> DONATE YOUR PET
+            </button>
+        </div>
+
+        <h2 class="section-title">
+            <span id="sectionTitle">Trending Pets</span>
+            <span id="locationInfo" style="font-size: 14px; color: #7F8C8D; font-weight: normal;"></span>
+        </h2>
+        <div class="pet-grid" id="petGrid">
+            <div class="empty-state">
+                <i class="fas fa-spinner fa-spin"></i>
+                <h3>Loading pets...</h3>
+            </div>
+        </div>
+
+        <h2 class="section-title">Nearby Services</h2>
+        <div class="pet-grid" id="servicesGrid">
+            <div class="empty-state">
+                <i class="fas fa-spinner fa-spin"></i>
+                <h3>Loading services...</h3>
+            </div>
+        </div>
+
+        <h2 class="section-title">Learning Resources</h2>
+        <p style="color: var(--text-light); margin-bottom: 16px;">Videos for animals and books for pet owners</p>
+        <div class="pet-grid" id="learningGrid">
+            <div class="empty-state">
+                <i class="fas fa-spinner fa-spin"></i>
+                <h3>Loading learning content...</h3>
+            </div>
+        </div>
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="home.html" class="bottom-nav-item active">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="cart.html" class="bottom-nav-item">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+            <span class="badge-count" id="cartBadge" style="display: none;">0</span>
+        </a>
+        <a href="refer-earn.html" class="bottom-nav-item">
+            <i class="fas fa-gift"></i>
+            <span>Refer</span>
+        </a>
+        <a href="account.html" class="bottom-nav-item">
+            <i class="fas fa-user"></i>
+            <span>Account</span>
+        </a>
+    </nav>
+
+
+    <script type="module" src="js/home.js"></script>
+</body>
+</html>

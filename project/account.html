@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account - PetConnect</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/account.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <span class="header-title">My Account</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top: 80px; margin-bottom: 100px;">
+        <div class="profile-header">
+            <div class="profile-avatar" id="profileAvatar">U</div>
+            <div class="profile-info">
+                <div class="profile-name" id="profileName">Loading...</div>
+                <div class="profile-contact">
+                    <div id="profileEmail" style="display: flex; align-items: center; gap: 8px; margin-bottom: 4px;">
+                        <i class="fas fa-envelope" style="color: var(--text-light);"></i>
+                        <span id="emailText">PetConnect@gmail.com</span>
+                    </div>
+                    <div id="profilePhone" style="display: flex; align-items: center; gap: 8px;">
+                        <i class="fas fa-phone" style="color: var(--text-light);"></i>
+                        <span id="phoneText">+919470433753</span>
+                    </div>
+                </div>
+            </div>
+            <button class="btn btn-outline" style="padding: 8px 16px;">
+                <i class="fas fa-edit"></i>
+            </button>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon" style="background: #FFE8CC;">
+                    <i class="fas fa-shopping-bag" style="color: #E8590C;"></i>
+                </div>
+                <div class="stat-info">
+                    <div class="stat-value" id="totalOrders">0</div>
+                    <div class="stat-label">Orders</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background: #D3F9D8;">
+                    <i class="fas fa-heart" style="color: #2B8A3E;"></i>
+                </div>
+                <div class="stat-info">
+                    <div class="stat-value" id="totalWishlist">0</div>
+                    <div class="stat-label">Wishlist</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon" style="background: #FFE3E3;">
+                    <i class="fas fa-paw" style="color: #C92A2A;"></i>
+                </div>
+                <div class="stat-info">
+                    <div class="stat-value" id="totalListings">0</div>
+                    <div class="stat-label">Listings</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <div class="menu-item" data-section="orders">
+                <div class="menu-icon">
+                    <i class="fas fa-box"></i>
+                </div>
+                <div class="menu-label">My Orders</div>
+                <i class="fas fa-chevron-right"></i>
+            </div>
+            <div class="menu-item" data-section="listings">
+                <div class="menu-icon">
+                    <i class="fas fa-list"></i>
+                </div>
+                <div class="menu-label">My Listings</div>
+                <i class="fas fa-chevron-right"></i>
+            </div>
+            <div class="menu-item" data-section="wishlist">
+                <div class="menu-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="menu-label">Wishlist</div>
+                <i class="fas fa-chevron-right"></i>
+            </div>
+            <div class="menu-item" onclick="window.location.href='refer-earn.html'">
+                <div class="menu-icon">
+                    <i class="fas fa-gift"></i>
+                </div>
+                <div class="menu-label">Refer & Earn</div>
+                <i class="fas fa-chevron-right"></i>
+            </div>
+        </div>
+
+        <div class="card" id="ordersSection" style="margin-top: 24px;">
+            <h3 style="margin-bottom: 16px;">My Orders</h3>
+            <div id="ordersContainer">
+                <div class="empty-state">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <h3>Loading orders...</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" id="listingsSection" style="margin-top: 24px;">
+            <h3 style="margin-bottom: 16px;">My Listings</h3>
+            <div id="listingsContainer">
+                <div class="empty-state">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <h3>Loading listings...</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" id="wishlistSection" style="margin-top: 24px;">
+            <h3 style="margin-bottom: 16px;">Wishlist</h3>
+            <div id="wishlistContainer">
+                <div class="empty-state">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <h3>Loading wishlist...</h3>
+                </div>
+            </div>
+        </div>
+
+        <button type="button" class="btn btn-outline" id="logoutBtn" style="width: 100%; margin-top: 24px; color: var(--error-color); border-color: var(--error-color);">
+            <i class="fas fa-sign-out-alt"></i> Logout
+        </button>
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="home.html" class="bottom-nav-item">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="cart.html" class="bottom-nav-item">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </a>
+        <a href="refer-earn.html" class="bottom-nav-item">
+            <i class="fas fa-gift"></i>
+            <span>Refer</span>
+        </a>
+        <a href="account.html" class="bottom-nav-item active">
+            <i class="fas fa-user"></i>
+            <span>Account</span>
+        </a>
+    </nav>
+
+    <script type="module" src="js/account.js"></script>
+</body>
+</html>

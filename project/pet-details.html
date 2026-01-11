@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Details - PetConnect</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/pet-details.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <button class="btn-back" onclick="history.back()">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <span class="header-title">Pet Details</span>
+                <button class="wishlist-btn" id="wishlistBtn">
+                    <i class="far fa-heart"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top: 80px; margin-bottom: 100px;">
+        <div id="petDetailsContainer">
+            <div class="empty-state">
+                <i class="fas fa-spinner fa-spin"></i>
+                <h3>Loading pet details...</h3>
+            </div>
+        </div>
+    </main>
+
+    <div class="bottom-actions">
+        <div class="quantity-selector">
+            <button class="qty-btn" id="decreaseQty">
+                <i class="fas fa-minus"></i>
+            </button>
+            <span class="qty-value" id="qtyValue">1</span>
+            <button class="qty-btn" id="increaseQty">
+                <i class="fas fa-plus"></i>
+            </button>
+        </div>
+        <button class="btn btn-primary" id="addToCartBtn" style="flex: 1;">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Add to Cart</span>
+        </button>
+    </div>
+
+    <div class="modal" id="reviewModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="document.getElementById('reviewModal').classList.remove('active')">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2 style="margin-bottom: 24px;">Write a Review</h2>
+            <form id="reviewForm">
+                <div class="input-group">
+                    <label>Rating</label>
+                    <div class="star-rating" id="starRating">
+                        <i class="far fa-star" data-rating="1"></i>
+                        <i class="far fa-star" data-rating="2"></i>
+                        <i class="far fa-star" data-rating="3"></i>
+                        <i class="far fa-star" data-rating="4"></i>
+                        <i class="far fa-star" data-rating="5"></i>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="reviewComment">Comment</label>
+                    <textarea id="reviewComment" rows="4" placeholder="Share your experience..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                    Submit Review
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <nav class="bottom-nav">
+        <a href="home.html" class="bottom-nav-item">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="cart.html" class="bottom-nav-item">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+            <span class="badge-count" id="cartBadge" style="display: none;">0</span>
+        </a>
+        <a href="refer-earn.html" class="bottom-nav-item">
+            <i class="fas fa-gift"></i>
+            <span>Refer</span>
+        </a>
+        <a href="account.html" class="bottom-nav-item">
+            <i class="fas fa-user"></i>
+            <span>Account</span>
+        </a>
+    </nav>
+
+    <script type="module" src="js/pet-details.js"></script>
+</body>
+</html>

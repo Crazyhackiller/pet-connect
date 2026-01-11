@@ -1,0 +1,232 @@
+.btn-back {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: var(--text-dark);
+  cursor: pointer;
+  padding: 8px;
+}
+
+.header-title {
+  flex: 1;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.coin-balance-card {
+  background: linear-gradient(135deg, var(--warning-color), #FFD43B);
+  border-radius: var(--border-radius);
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: var(--shadow-hover);
+}
+
+.coin-icon {
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: white;
+}
+
+.coin-info {
+  flex: 1;
+}
+
+.coin-label {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.coin-value {
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.referral-code-container {
+  background: var(--light-bg);
+  border-radius: var(--border-radius);
+  padding: 24px;
+  text-align: center;
+}
+
+.referral-code-label {
+  color: var(--text-light);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.referral-code {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary-color);
+  letter-spacing: 4px;
+  margin-bottom: 16px;
+  font-family: 'Courier New', monospace;
+}
+
+.share-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.share-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: var(--transition);
+  color: white;
+  font-weight: 600;
+}
+
+.share-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.share-btn i {
+  font-size: 32px;
+}
+
+.share-btn.whatsapp {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+}
+
+.share-btn.facebook {
+  background: linear-gradient(135deg, #1877F2, #0C5DBD);
+}
+
+.share-btn.twitter {
+  background: linear-gradient(135deg, #1DA1F2, #0D8BD9);
+}
+
+.steps-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.step-number {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, var(--primary-color), #FF8787);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--text-dark);
+}
+
+.step-desc {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+.referral-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: var(--light-bg);
+  border-radius: var(--border-radius);
+  margin-bottom: 12px;
+}
+
+.referral-info {
+  flex: 1;
+}
+
+.referral-name {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.referral-date {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+.referral-coins {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--success-color);
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.status-badge.completed {
+  background: #D3F9D8;
+  color: #2B8A3E;
+}
+
+.status-badge.pending {
+  background: #FFE8CC;
+  color: #E8590C;
+}
+
+@media (max-width: 768px) {
+  .coin-balance-card {
+    padding: 24px;
+  }
+
+  .coin-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 30px;
+  }
+
+  .coin-value {
+    font-size: 24px;
+  }
+
+  .referral-code {
+    font-size: 24px;
+  }
+
+  .share-buttons {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

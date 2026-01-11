@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refer & Earn - PetConnect</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/refer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <button class="btn-back" onclick="window.location.href='home.html'">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <span class="header-title">Refer & Earn</span>
+                <div style="width: 40px;"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="margin-top: 80px; margin-bottom: 100px;">
+        <div class="coin-balance-card">
+            <div class="coin-icon">
+                <i class="fas fa-coins"></i>
+            </div>
+            <div class="coin-info">
+                <div class="coin-label">Your Balance</div>
+                <div class="coin-value" id="coinBalance">0 Coins</div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top: 24px;">
+            <h3 style="margin-bottom: 16px; text-align: center;">
+                <i class="fas fa-gift" style="color: var(--primary-color);"></i>
+                Share & Earn 50 Coins
+            </h3>
+            <p style="text-align: center; color: var(--text-light); margin-bottom: 24px;">
+                Invite your friends to join PetConnect and earn 50 coins for each successful referral!
+            </p>
+
+            <div class="referral-code-container">
+                <div class="referral-code-label">Your Referral Code</div>
+                <div class="referral-code" id="referralCode">LOADING...</div>
+                <button class="btn btn-primary" id="copyCodeBtn" style="width: 100%; margin-top: 16px;">
+                    <i class="fas fa-copy"></i> Copy Code
+                </button>
+            </div>
+
+            <div class="divider">
+                <span>Share via</span>
+            </div>
+
+            <div class="share-buttons">
+                <button class="share-btn whatsapp" id="shareWhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </button>
+                <button class="share-btn facebook" id="shareFacebook">
+                    <i class="fab fa-facebook"></i>
+                    <span>Facebook</span>
+                </button>
+                <button class="share-btn twitter" id="shareTwitter">
+                    <i class="fab fa-twitter"></i>
+                    <span>Twitter</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top: 24px;">
+            <h3 style="margin-bottom: 16px;">How It Works</h3>
+            <div class="steps-container">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <div class="step-title">Share Your Code</div>
+                        <div class="step-desc">Share your unique referral code with friends</div>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <div class="step-title">Friend Signs Up</div>
+                        <div class="step-desc">They register using your referral code</div>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <div class="step-title">Earn Coins</div>
+                        <div class="step-desc">Get 50 coins instantly in your wallet</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top: 24px;">
+            <h3 style="margin-bottom: 16px;">Referral History</h3>
+            <div id="referralHistory">
+                <div class="empty-state">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <h3>Loading...</h3>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="home.html" class="bottom-nav-item">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="cart.html" class="bottom-nav-item">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+        </a>
+        <a href="refer-earn.html" class="bottom-nav-item active">
+            <i class="fas fa-gift"></i>
+            <span>Refer</span>
+        </a>
+        <a href="account.html" class="bottom-nav-item">
+            <i class="fas fa-user"></i>
+            <span>Account</span>
+        </a>
+    </nav>
+
+    <script type="module" src="js/refer-earn.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetConnect - Login</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h1>🐾 PetConnect</h1>
+                <p>Welcome back! Login to continue</p>
+            </div>
+
+            <div id="alertContainer"></div>
+
+            <form id="loginForm">
+                <div class="auth-tabs">
+                    <button type="button" class="auth-tab active" data-tab="email">
+                        <i class="fas fa-envelope"></i> Email
+                    </button>
+                    <button type="button" class="auth-tab" data-tab="phone">
+                        <i class="fas fa-phone"></i> Phone
+                    </button>
+                </div>
+
+                <div id="emailTab" class="tab-content">
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                        >
+                    </div>
+                </div>
+
+                <div id="phoneTab" class="tab-content" style="display: none;">
+                    <div class="input-group">
+                        <label for="phone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Enter your phone number"
+                            autocomplete="tel"
+                        >
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                    >
+                </div>
+
+                <div class="input-group" style="display: flex; align-items: center; gap: 8px;">
+                    <input type="checkbox" id="remember" style="width: auto;">
+                    <label for="remember" style="margin: 0;">Remember Me</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 24px;">
+                    <span id="loginBtnText">Login</span>
+                    <span id="loginBtnLoading" style="display: none;">
+                        <span class="loading"></span>
+                    </span>
+                </button>
+            </form>
+
+            <div class="auth-link">
+                Don't have an account? <a href="register.html">Register Now</a>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/auth.js"></script>
+    <script type="module" src="js/login.js"></script>
+</body>
+</html>
